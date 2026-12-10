@@ -30,7 +30,7 @@ A backup of the コツ minimal pairs test. The original [minimal pairs test](htt
 
 - `Only Devoiced Words`: Only shows words containing devoicing.
 
-- `Strict Pair Finding`: Only shows pairs where both words in the pair belong to a selected pattern. The default behavior shows any pair containing at least one of the selected patterns.
+- `Strict Pair Finding`: Only shows pairs where all words in the pair belong to a selected pattern. The default behavior shows any pair containing at least one of the selected patterns.
 
 - `Pause After Corrent Answer`: Disables automatically advancing to the next pair after a correct answer is submitted.
 
