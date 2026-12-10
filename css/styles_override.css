@@ -110,8 +110,12 @@ input[type=checkbox]:checked ~ .spoiler {
 }
 
 @media (prefers-color-scheme:dark) {
+    :root {
+        --bs-body-color: #dee2e6;
+        --bs-body-bg: #444;
+    }
     .text-muted {
-        color: #DEE2E6;
+        /* color: #DEE2E6; */
         opacity: 0.75;
     }
     code {
@@ -189,4 +193,38 @@ input {
 
 input[type=range] {
     width: 100%;
+}
+
+.tooltip {
+    position: relative;
+    user-select: none;
+    cursor: pointer;
+}
+.tooltip::after {
+    content: attr(tooltip);
+    position: absolute;
+    bottom: calc(100% + 0.2em);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    width: max-content;
+    max-width: 50vw;
+    text-align: center;
+    color: var(--bs-body-color);
+    background-color: var(--bs-body-bg);
+    border: var(--bs-border-width) solid var(--bs-border-color);
+    border-radius: 0.25em;
+    padding: 0.125em 0.25em;
+    pointer-events: none;
+    visibility: hidden;
+    opacity: 0;
+    white-space: pre-line;
+
+    --fast-fade: 0.1s cubic-bezier(0,0,0,1);
+    transition: opacity var(--fast-fade);
+}
+.tooltip:hover::after,
+.tooltip:focus::after {
+    opacity: 1;
+    visibility: visible;
 }

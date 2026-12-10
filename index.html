@@ -158,30 +158,32 @@
                 </div>
                 <div>
                     <h4 class="text-center mt-2">Other</h4>
-                    <div class="options-group" title="Only shows words containing devoicing.">
+                    <div class="options-group">
                         <input type="checkbox" class="form-check-input me-2 form-check-inline pair-checkbox-input refresh-pair-checkbox" id="devoiced">
                         <label for="devoiced" class="text-muted">Only Devoiced Words</label>
                     </div>
-                    <div class="options-group" title="Only shows pairs where all words in the pair belong to a selected pattern.&#013;The default behavior shows any pair containing at least one of the selected patterns.">
+                    <div class="options-group">
                         <input type="checkbox" class="form-check-input me-2 form-check-inline pair-checkbox-input refresh-pair-checkbox" id="strict-pair-finding">
                         <label for="strict-pair-finding" class="text-muted">Strict Pair Finding</label>
+                        <span class="tooltip" tooltip="Only shows pairs where all words in the pair belong to a selected pattern.&#10;The default behavior shows any pair containing at least one of the selected patterns.">&nbsp;(?)</span>
                     </div>
-                    <div class="options-group" title="Disables automatically advancing to the next pair after a correct answer is submitted.">
+                    <div class="options-group">
                         <input type="checkbox" class="form-check-input me-2 form-check-inline pair-checkbox-input" id="pause-after-correct">
                         <label for="pause-after-correct" class="text-muted">Pause After Correct Answers</label>
                     </div>
-                    <div class="options-group" title="Plays audio of the selected answer when an incorrect answer is submitted.">
+                    <div class="options-group">
                         <input type="checkbox" class="form-check-input me-2 form-check-inline pair-checkbox-input" id="play-after-incorrect">
                         <label for="play-after-incorrect" class="text-muted">Play Incorrect Answer Audio</label>
+                        <span class="tooltip" tooltip="Plays audio of the selected answer when an incorrect answer is submitted.">&nbsp;(?)</span>
                     </div>
-                    <div class="options-group" title="Adds white noise to the audio, making it tougher to hear.">
+                    <div class="options-group">
                         <input type="checkbox" class="form-check-input me-2 form-check-inline pair-checkbox-input refresh-audio-input" id="add-noise">
                         <label for="add-noise" class="text-muted">Add White Noise</label>
                     </div>
                     <div class="options-group">
                         <input id="noise-amount" class="refresh-audio-input" type="range" min="0.01" max="0.1" value="0.02" step="any">
                     </div>
-                    <div class="options-group" title="Muffles the audio, making it harder to hear.">
+                    <div class="options-group">
                         <input type="checkbox" class="form-check-input me-2 form-check-inline pair-checkbox-input refresh-audio-input" id="add-muffle">
                         <label for="add-muffle" class="text-muted">Muffle Audio</label>
                     </div>
@@ -193,7 +195,7 @@
                     <h4 class="text-center mt-2">Shortcuts</h4>
                     <div id="shortcuts-container">
                         <div class="shortcut-wrapper">
-                            <label class="text-muted" for="answer_button_1" title="The keybind to use to click each answer button.">Answer Buttons&nbsp;</label>
+                            <label class="text-muted" for="answer_button_1">Answer Buttons&nbsp;</label>
                             <div class="shortcut-input-container">
                                 <input type="text" value="1" class="shortcut-input form-text" id="answer_button_1">
                                 <input type="text" value="2" class="shortcut-input form-text" id="answer_button_2">
@@ -201,13 +203,13 @@
                             </div>
                         </div>
                         <div class="shortcut-wrapper">
-                            <label class="text-muted" for="continue" title="The keybind to use to click the continue button.">Continue&nbsp;</label>
+                            <label class="text-muted" for="continue">Continue&nbsp;</label>
                             <div class="shortcut-input-container">
                                 <input type="text" value="Space" class="shortcut-input form-text" id="continue">
                             </div>
                         </div>
                         <div class="shortcut-wrapper">
-                            <label class="text-muted" for="play_audio" title="The keybind to use to replay audio.">Play Audio&nbsp;</label>
+                            <label class="text-muted" for="play_audio">Play Audio&nbsp;</label>
                             <div class="shortcut-input-container">
                                 <input type="text" value="r"  class="shortcut-input form-text" id="play_audio">
                             </div>
