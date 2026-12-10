@@ -201,7 +201,7 @@ input[type=range] {
     cursor: pointer;
 }
 .tooltip::after {
-    content: attr(tooltip);
+    content: attr(data-tooltip);
     position: absolute;
     bottom: calc(100% + 0.2em);
     left: 50%;
